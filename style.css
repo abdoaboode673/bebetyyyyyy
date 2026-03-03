@@ -1,0 +1,165 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #4e0f16, #8b1e2d);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial;
+}
+
+.card {
+    background: #fdf2f4;
+    width: 500px;
+    padding: 40px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.page {
+    display: none;
+}
+
+.page.active {
+    display: block;
+}
+
+h1 {
+    color: #d6336c;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+p {
+    color: #444;
+    font-size: 20px;
+    margin: 20px 0;
+}
+
+button {
+    padding: 10px 25px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+.yes {
+    background: #ff4d88;
+    color: white;
+}
+
+.big {
+    font-size: 22px;
+    padding: 15px 35px;
+}
+
+.no {
+    background: #ccc;
+    position: relative;
+}
+
+.timeline-vertical {
+    margin-top: 30px;
+}
+
+.timeline-event {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    opacity: 0; /* بداية الأحداث تكون مخفية */
+    transform: translateY(50px); /* إخفاء الأحداث */
+    transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+.timeline-event.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.timeline-dot {
+    width: 30px;
+    height: 30px;
+    background-color: #d6336c;
+    border-radius: 50%;
+    margin-right: 20px;
+}
+
+.timeline-box {
+    background-color: #f1f1f1;
+    padding: 10px;
+    border-radius: 10px;
+    width: 100%;
+}
+
+.memories-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.memory img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+audio {
+    display: none;
+}
+
+#loveMessage {
+    font-size: 24px;
+    color: #ff4d88;
+    margin-top: 20px;
+    display: none;
+}
+
+.hidden {
+    display: none;
+}
+
+.back-to-start {
+    margin-top: 20px;
+    background: #4e0f16;
+    color: white;
+    padding: 10px 25px;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 20px;
+}
+/* Hidden love message */
+#loveMessage {
+    display: none;
+    text-align: center;
+    padding: 20px;
+    background-color: #fff0f5;
+    border-radius: 20px;
+    width: 80%;
+    margin: 0 auto;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+#loveMessage h2 {
+    color: #ff4d88;
+}
+
+#loveMessage .languages p {
+    color: #333;
+    font-size: 18px;
+    margin: 5px 0;
+}
+
+#loveMessage .hearts p {
+    font-size: 24px;
+    color: #ff69b4;
+}
+
+#loveMessage img {
+    margin: 20px 0;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}

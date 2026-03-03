@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>كل ذكرى وانتي حياتي 🤍</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="card">
+
+    <!-- PAGE 1 -->
+    <div id="page1" class="page active">
+        <h1>  ❤️ بيبيييييييييييي </h1>
+        <p>مين حبيبيييييييييييي اناااااا</p>
+        <div class="buttons">
+            <button class="yes" onclick="goToPage(2)">اناااااااااا</button>
+            <button class="no" id="noBtn">مو انا </button>
+        </div>
+    </div>
+
+    <!-- PAGE 2 -->
+    <div id="page2" class="page">
+        <h1> يارووحووووووو 😍</h1>
+        <p>كل ذكرى النا ونحن سوى 😍😍</p>
+        <button class="yes" onclick="goToPage(3)">ابوثوووووو 💕</button>
+    </div>
+
+    <!-- PAGE 3 -->
+    <div id="page3" class="page">
+
+
+
+        <!-- القسم الأول: نص فقط -->
+        <section class="section banner-section">
+            <p class="banner-text">ثمانية أشهر من الحب، وكأنها عمر كامل من السعادة 💖</p>
+            
+            <p class="banner-text">ثمانية أشهر مرّت، لكن قلبي ما زال يخفق كما في اليوم الأول 💖</p>
+
+            <p class="banner-text">كل يوم في هذه الأشهر الثمانية كان بداية قصة جديدة بيننا 💖</p>
+
+            <p class="banner-text"> في ثمانية أشهر تعلمت أن الحب ليس وقتًا يُحسب، بل حياة تُعاش💖</p>
+
+            <p class="banner-text">ثمانية أشهر من الضحك، من الحنين، من العناق، من الأمان الذي لا ينتهي 💖💖</p>
+            
+            <p class="banner-text"><strong>ذكرياتنا الصغيرة صارت كنزًا كبيرًا، أعود إليها كلما اشتقت إليك💖💖</strong></p>
+        </section>
+
+        
+
+        <!-- القسم الثالث: الذكريات -->
+        <section class="memories-section">
+            <h2 class="section-title">بنوتتي 🤍</h2>
+
+            <div class="memories-grid">
+                <div class="memory">
+                    <img src="memory1.jpg" alt="ذكرى 1">
+                    <p>💖</p>
+                </div>
+
+                <div class="memory">
+                    <img src="memory2.jpg" alt="ذكرى 2">
+                    <p>💖</p>
+                </div>
+
+                <div class="memory">
+                    <img src="memory3.jpg" alt="ذكرى 3">
+                    <p>💖</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- موسيقى -->
+        <audio id="music" src="music.mp3" preload="auto"></audio>
+
+        <button class="yes" onclick="goToPage(4)"> هووون مامييييييي❤️</button>
+    </div>
+
+    <!-- PAGE 4 -->
+   <div id="page4" class="page">
+        <h1>بدي قلك شغلة اخيرة  💍</h1>
+        <p> حزري شوو !!</p>
+        <button class="yes big" onclick="showLoveMessage()">شوووووووووووو ❤️</button>
+    </div>
+
+    <!-- Love message pop-up -->
+    <div id="loveMessage" class="page hidden">
+        <div class="message">
+            <h2>This is for you 😍😊</h2>
+            <img src="Zc.jpg" alt="flower bouquet" width="300">
+            <div class="languages">
+                <p><strong>ENGLISH:</strong> I Love You</p>
+                <p><strong>URDU:</strong> میں تم سے پیار کرتا ہوں</p>
+                <p><strong>HINDI:</strong> मैं तुमसे प्यार करता हूँ</p>
+                <p><strong>FRENCH:</strong> Je T'aime</p>
+                <p><strong>SPANISH:</strong> Te Amo</p>
+            </div>
+            <div class="hearts">
+                <p>❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️</p>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
